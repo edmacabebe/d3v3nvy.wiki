@@ -6,20 +6,36 @@ What property or column or element that is a key or a set of crucial keys for se
 
 However, alas, there exist, especially for document-based databases, a schema pattern for containing industry-specific content that meets the "as is" and "as used" [high-performant data-model ideals](https://developer.marklogic.com/learn/data-modeling).
 
+Calling on the [Envelop Pattern](https://github.com/marklogic-community/marklogic-data-hub/wiki/Envelope-Pattern) to get up on the stage please.
+
 Makes sense? But here's our innovation. Although, I'm aware of the merits of designing/writing our data model schema as XML, our omnicient yet parochial/dogmatic technology leaders are adverse to using it, unfortunately. In spite of it, they also wait for us to spoon feed them of what would be the better design. So we quietly came up with our own JSON version of the EP.
 
 ```javascript
 document : {
-header : {}
-content: {}
-metadata: {
-triples: {}
-}
+..header : {},
+..content: {},
+..metadata: {
+....triples: [],
+....friends: []
+..}
 }
 ```
 
+The header property, may now be conveniently used to contain properties that speeds-up our eventual search functionalities, using its properties as key indeces. For example,
 
-Calling on the [Envelop Pattern](https://github.com/marklogic-community/marklogic-data-hub/wiki/Envelope-Pattern) to get up on the stage please.
+```javascript
+header : {
+..names : {
+..},
+..identity: ""
+..},
+..address: ""
+}
+``` 
+
+While the content property is obviously used solely for the purpose of containing domain specific properties that will address your app's requirements.
+
+Finally, the metadata, as its name implies, is intended to contain extra data about this document, such as semantics, relationships and what have you.
 
 
 
