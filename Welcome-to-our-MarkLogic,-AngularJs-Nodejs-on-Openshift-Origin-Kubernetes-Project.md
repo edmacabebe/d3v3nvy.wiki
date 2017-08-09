@@ -1,5 +1,5 @@
 By [Edison Macabebe](edmacabebe@gmail.com) or
-[look me up in my linkedin] (https://www.linkedin.com/in/edison-macabebe-31709b35/)
+#[look me up in my linkedin](https://www.linkedin.com/in/edison-macabebe-31709b35/)
 
 Here, we will be discussing mostly the strategies, architectures, patterns, approaches, processes and hacks that we've learned along the way. So stay tuned, watch and also learn from our bumps, trips, falls but most importantly, our breakthroughs -- that we will gladly share.
 
@@ -12,3 +12,6 @@ First thing that we would like to share is how we broke-up a ready-made prototyp
 3. In the frontend, is our presentation layer. We used the AngularJS framework for our javascript code in handling dynamic data coming from ML through the API using the HTTP restful protocol. Actually, we have also spent efforts to prototype our front-end using Angular (version 4), and the result was, it was too beautiful and elegant for our own good. Management have to put us on a leash, so as not to overshadow their facade of technological dominance.
 
 To know more, please read our [detailed blog about it](https://github.com/edmacabebe/d3v3nvy/blob/master/README.md).
+
+[Prev](https://github.com/edmacabebe/d3v3nvy/blob/master/README.md)
+[Next:](https://github.com/edmacabebe/d3v3nvy/wiki/Welcome-to-our-MarkLogic,-AngularJs-Nodejs-on-Openshift-Origin-Kubernetes-Project)
