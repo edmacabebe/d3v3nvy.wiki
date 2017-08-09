@@ -26,6 +26,10 @@ The header property, may now be conveniently used to contain properties that spe
 ```javascript
 header : {
 ..names : {
+....firstName: "",
+....lastName: "",
+....middleName: "",
+....fullName: ""
 ..},
 ..identity: ""
 ..},
