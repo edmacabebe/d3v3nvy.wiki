@@ -6,6 +6,8 @@ What property or column or element that is a key or a set of crucial keys for se
 
 However, alas, there exist, especially for document-based databases, a schema pattern for containing industry-specific content that meets the "as is" and "as used" [high-performant data-model ideals](https://developer.marklogic.com/learn/data-modeling).
 
+Calling on the [Envelop Pattern](https://github.com/marklogic-community/marklogic-data-hub/wiki/Envelope-Pattern) to get up on the stage please.
+
 
 
 
