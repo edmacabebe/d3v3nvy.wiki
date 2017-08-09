@@ -1,4 +1,5 @@
-##By Edison Macabebe - edmacabebe@gmail.com
+By Edison Macabebe - edmacabebe@gmail.com
+https://www.linkedin.com/in/edison-macabebe-31709b35/
 
 Here, we will be discussing mostly the strategies, architectures, patterns, approaches, processes and hacks that we've learned along the way. So stay tuned, watch and also learn from our bumps, trips, falls but most importantly, our breakthroughs -- that we will gladly share.
 
