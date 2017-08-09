@@ -1,6 +1,4 @@
-By [Edison Macabebe](edmacabebe@gmail.com) or
-
-#[look me up in my linkedin](https://www.linkedin.com/in/edison-macabebe-31709b35/)
+By [Edison Macabebe](edmacabebe@gmail.com) || [look me up in my linkedin](https://www.linkedin.com/in/edison-macabebe-31709b35/)
 
 Here, we will be discussing mostly the strategies, architectures, patterns, approaches, processes and hacks that we've learned along the way. So stay tuned, watch and also learn from our bumps, trips, falls but most importantly, our breakthroughs -- that we will gladly share.
 
@@ -14,6 +12,6 @@ First thing that we would like to share is how we broke-up a ready-made prototyp
 
 To know more, please read our [detailed blog about it](https://github.com/edmacabebe/d3v3nvy/blob/master/README.md).
 
-[Prev](https://github.com/edmacabebe/d3v3nvy/blob/master/README.md)
-
+[Prev](https://github.com/edmacabebe/d3v3nvy/blob/master/README.md)  
+---
 [Next:](https://github.com/edmacabebe/d3v3nvy/wiki/Welcome-to-our-MarkLogic,-AngularJs-Nodejs-on-Openshift-Origin-Kubernetes-Project)
