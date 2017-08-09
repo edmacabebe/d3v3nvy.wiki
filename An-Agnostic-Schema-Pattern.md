@@ -1,6 +1,6 @@
 By [Edison Macabebe](edmacabebe@gmail.com) || [look me up in my linkedin](https://www.linkedin.com/in/edison-macabebe-31709b35/)
 
-
+One of the pains of many developers is figuring out how or what best to represent schema's for each domain. A Domain's data schematic do definitely differ substantially when compared to another. By domain, the standard thought process is, that it is synonymous to an industry.
 
 
 
