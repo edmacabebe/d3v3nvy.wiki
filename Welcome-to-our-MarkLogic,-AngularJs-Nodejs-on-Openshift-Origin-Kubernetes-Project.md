@@ -12,4 +12,4 @@ First thing that we would like to share is how we broke-up a ready-made prototyp
 2. In the middle-tier, is our NodeJs Client API. It acts as the Business Logic layer for our application. We've configured it to communicate to ML via Restful services, in the spirit of a Microservice.
 3. In the frontend, is our presentation layer. We used the AngularJS framework for our javascript code in handling dynamic data coming from ML through the API using the HTTP restful protocol. Actually, we have also spent efforts to prototype our front-end using Angular (version 4), and the result was, it was too beautiful and elegant for our own good. Management have to put us on a leash, so as not to overshadow their facade of technological dominance.
 
-For more details about our project structure, please read our [detailed blog about it](https://github.com/edmacabebe/d3v3nvy/blob/master/README.md).
+To know more, please read our [detailed blog about it](https://github.com/edmacabebe/d3v3nvy/blob/master/README.md).
