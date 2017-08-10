@@ -3,7 +3,7 @@ By [Edison Macabebe](edmacabebe@gmail.com) || [look me up in my linkedin](https:
 ```
 http://localhost:8000 is all it takes to get into the MarkLogic Query console
 ```
-True, if MarkLogic server is up and running.  Before I repeat all that has been said about this tool, by no less than MarkLogic themselves, allow me to point you to them or Google them if need be.  One of such guide is that you need to look at is, [https://docs.marklogic.com/guide/qconsole/intro](https://docs.marklogic.com/guide/qconsole/intro) which leads you to its [walkthrough chapter](https://docs.marklogic.com/guide/qconsole/walkthru) and to its [shortcuts](https://docs.marklogic.com/guide/qconsole/shortcuts) and finally on ML [administration aspects](https://docs.marklogic.com/guide/qconsole/admin)
+True, if MarkLogic server is up and running.  Before I repeat all that has been said about this tool, by no less than MarkLogic themselves, allow me to point you to them or Google them if need be.  One of such guide is that you need to look at is its, [introduction](https://docs.marklogic.com/guide/qconsole/intro) which leads you to its [walkthrough chapter](https://docs.marklogic.com/guide/qconsole/walkthru) and to its [shortcuts](https://docs.marklogic.com/guide/qconsole/shortcuts) and finally on ML [administration aspects](https://docs.marklogic.com/guide/qconsole/admin)
 
 
 
