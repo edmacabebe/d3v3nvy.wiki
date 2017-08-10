@@ -31,4 +31,4 @@ Easy-peasy? Sweet! We'll drill into each of the line in the automated script we'
 
 
 
-[Prev:An Agnostic Schema Pattern](https://github.com/edmacabebe/d3v3nvy/wiki/An-Agnostic-Schema-Pattern)  <<------->> [Next:]()
+[Prev:An Agnostic Schema Pattern](https://github.com/edmacabebe/d3v3nvy/wiki/An-Agnostic-Schema-Pattern)  <<------->> [Next:The Magic of the MarkLogic Query Console](https://github.com/edmacabebe/d3v3nvy/wiki/The-Magic-of-the-MarkLogic-Query-Console)
