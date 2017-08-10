@@ -6,7 +6,22 @@ If the developer opts to run it as a container in docker, with the assumption th
 
 DEV.LOCAL/platform/MarkLogic, move/copy the ML.rpm to this folder under tmp. Then rename it to MarkLogic.rpm. The developer may then invoke, make build. This will in-effect build the docker image for ML automatically.
 
+So as not to make unnecessary process or resource depletions, ensure that if there is a running MarkLogic service in your local OS, shut it down.  to do so, invoke either the ff:
 
+..* sudo systemctl stop MarkLogic
+..* sudo service MarkLogic stop
+
+You are no free to call docker to spin the MarkLogic server image into active service by invoking,
+
+..* docker run --name ml9 -d -p 8000:8000 -p 8001:8001 -p 8002:8002 marklogic9 for a quick trial spin or
+..* docker run --name ml9 -d -p 8000:8000 -p 8001:8001 -p 8002:8002 -p 8070:8070 --privileged=true -v /var/opt/MarkLogic:/var/opt/MarkLogic marklogic9
+
+The latter command, is preferred because it allows us more flexibility since it provides vis-a-vis local filesystem synchronization with what is running on the MarkLogic container. We'll demonstrate this bit later, in the meantime, proceed to run bootstrap, initialization and data ingestion script by changing the current working directory to
+
+SRC/DATA/IntegraCheck/ then invoke
+sh ./deploy.sh local
+
+Now, we are ready to spin off the ML server 
 We've made extra lengths to make the life of developers easier when we will eventually hand this project down to them. 
 
 
