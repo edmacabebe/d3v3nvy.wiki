@@ -19,7 +19,6 @@ docker run --name ml9 -d -p 8000:8000 -p 8001:8001 -p 8002:8002 -p 8070:8070 --p
 ```
 The former command allows you start an ML server all fresh with no data loaded yet in its filesystem in the container. The query console, when accessed as http://localhost:8000 can be viewed with a screen similar to the below
 
-![alt text](../DEV.LOCAL/documents/images/fresh-queryconsole.png)
 ![MarkLogic Query Console at fresh state](../DEV.LOCAL/documents/images/fresh-queryconsole.png)
 
 The latter command, is preferred because it allows us more flexibility since it provides vis-a-vis local filesystem synchronization with what is running on the MarkLogic container. We'll demonstrate this bit later.  In the meantime, proceed to run bootstrap, initialization and data ingestion script by changing the current working directory to
