@@ -14,8 +14,8 @@ sudo service MarkLogic stop
 ```
 You are now free to call docker to spin the MarkLogic server image into active service by invoking,
 ```
-..* docker run --name ml9 -d -p 8000:8000 -p 8001:8001 -p 8002:8002 marklogic9 for a quick trial spin or
-..* docker run --name ml9 -d -p 8000:8000 -p 8001:8001 -p 8002:8002 -p 8070:8070 --privileged=true -v /var/opt/MarkLogic:/var/opt/MarkLogic marklogic9
+docker run --name ml9 -d -p 8000:8000 -p 8001:8001 -p 8002:8002 marklogic9 for a quick trial spin or
+docker run --name ml9 -d -p 8000:8000 -p 8001:8001 -p 8002:8002 -p 8070:8070 --privileged=true -v /var/opt/MarkLogic:/var/opt/MarkLogic marklogic9
 ```
 The latter command, is preferred because it allows us more flexibility since it provides vis-a-vis local filesystem synchronization with what is running on the MarkLogic container. We'll demonstrate this bit later.  In the meantime, proceed to run bootstrap, initialization and data ingestion script by changing the current working directory to
 ```
