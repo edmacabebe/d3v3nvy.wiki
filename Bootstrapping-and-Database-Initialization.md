@@ -8,26 +8,22 @@ DEV.LOCAL/platform/MarkLogic, move/copy the ML.rpm to this folder under tmp. The
 
 So as not to make unnecessary process or resource depletions, ensure that if there is a running MarkLogic service in your local OS, shut it down.  to do so, invoke either the ff:
 
-..* sudo systemctl stop MarkLogic
-..* sudo service MarkLogic stop
+..+ sudo systemctl stop MarkLogic
+..+ sudo service MarkLogic stop
 
 You are no free to call docker to spin the MarkLogic server image into active service by invoking,
 
 ..* docker run --name ml9 -d -p 8000:8000 -p 8001:8001 -p 8002:8002 marklogic9 for a quick trial spin or
 ..* docker run --name ml9 -d -p 8000:8000 -p 8001:8001 -p 8002:8002 -p 8070:8070 --privileged=true -v /var/opt/MarkLogic:/var/opt/MarkLogic marklogic9
 
-The latter command, is preferred because it allows us more flexibility since it provides vis-a-vis local filesystem synchronization with what is running on the MarkLogic container. We'll demonstrate this bit later, in the meantime, proceed to run bootstrap, initialization and data ingestion script by changing the current working directory to
+The latter command, is preferred because it allows us more flexibility since it provides vis-a-vis local filesystem synchronization with what is running on the MarkLogic container. We'll demonstrate this bit later.  In the meantime, proceed to run bootstrap, initialization and data ingestion script by changing the current working directory to
 
 SRC/DATA/IntegraCheck/ then invoke
 sh ./deploy.sh local
 
-Now, we are ready to spin off the ML server 
 We've made extra lengths to make the life of developers easier when we will eventually hand this project down to them. 
 
-
-
-
-
+Easy-peasy? Sweet! We'll drill into each of the line in the automated script we've assembled in another blog soon. For the meantime, let's start doing some MarkLogic basic data operations.
 
 
 
