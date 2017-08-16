@@ -56,13 +56,14 @@ xquery version "1.0-ml";
 import module namespace search =
  "http://marklogic.com/appservices/search"
  at "/MarkLogic/appservices/search/search.xqy";
-search:suggest("*orge",<options xmlns="http://marklogic.com/appservices/search">
+let $options = <options xmlns="http://marklogic.com/appservices/search">
 <constraint name="suggestions">
     <range type="xs:string" collation="http://marklogic.com/collation/">
       <field name="any-field-name"/>
     </range>
   </constraint>
-  <default-suggestion-source ref="suggestions" /></options>)
+  <default-suggestion-source ref="suggestions" /></options>
+search:suggest("*orge",$options)
 ```
 
 
