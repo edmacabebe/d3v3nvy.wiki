@@ -1,13 +1,38 @@
 By [Edison Macabebe](edmacabebe@gmail.com) || [look me up in my linkedin](https://www.linkedin.com/in/edison-macabebe-31709b35/)
 
-When it comes to enabling MarkLogic's Indexes in order to alleviate our "Search" requirements that fetches results in blazing sub-second speeds, setting up one type of index is just like barely touching the surface of an ice-berg. MarkLogic's index tools comes in various types designed to solve or tailor-fit many of our indexing problems. But to cover them all an article so that we could digest all of it is too overwhelming and will definitely need volumes of pages.
+When it comes to enabling MarkLogic's Indexes in order to alleviate our "Search" requirements that fetches results in blazing sub-second speeds, setting up one type of index is just like barely touching the surface of indexing iceberg. MarkLogic's index tools comes in various types designed to solve or tailor-fit many of our indexing problems. But to cover them all an article so that we could digest all of it is too overwhelming and will definitely need volumes of pages.
 
-Rather, if it is what you're looking for, let me bring you to a reference that really helped me understand and kicked-off my dive-deep into Indexing in MarkLogic, and this is the bible for it -- [Inside MarkLogic Server](http://developer.marklogic.com/inside-marklogic).
+Rather, if it is what you're looking for, let me bring you to a reference that really helped me understand and kicked-off my dive-deep into Indexing in MarkLogic, and this is one of a very general guide for it -- [Inside MarkLogic Server](http://developer.marklogic.com/inside-marklogic).
 
-Most basic and very general of all is the Universal Index. By default, the moment Documents are ingested or created in the DB, it is automatically indexed by MarKLogic as a Term List index. You may read on this in detail in [here](https://docs.marklogic.com/guide/concepts/indexing). 
+By default, the moment Documents are ingested or created in a MarkLogic AppServer DB, it is automatically indexed as a Term List index or also known as the Universal Index. You may read on this in detail in [here](https://docs.marklogic.com/guide/concepts/indexing). When you're done with those, get back here, I'll try to cover how I've solved our required use-cases.
+
+My fixation on MarkLogic's Indexing was borne by the fact that our topic is about the 2 key use-cases that can only be made to reality through indexing. Of all there are, only one specific type of indexing technique that can efficiently enable it, and what I'm referring to here is the Field Range Index. Feel free to correct me I'm wrong.
+
+As somebody not too initiated with its utility at first, choosing and eventually using it was a mystery and cumbersome. 
+
+Take the case of Auto-Suggest. It's most basic form almost naturally comes out of the box, or so I thought. From my shallow experience and reading all MarkLogic references, such as [ [developer's guide](developer.marklogic.com), [docs](https://docs.marklogic.com) ], specifically about the subject could have easily drowned me. But my patience and persistence paid-off. Here, the docs provides only, as expected the basics. 
+
+Let's begin with baby-steps as well. From what I gathered, to get started, let's initialize a DB, calling it Samples. 
+
+#1. Ingest a document, with a URI: /content/george.xml which is to contain
+```
+<?xml  version="1.0" encoding="UTF-8"?>
+<book>
+...<bookTitle>All About George</bookTitle>
+...<chapter1>
+......<chapterTitle>Curious George</chapterTitle>
+......<para>George Washington crossed the Delaware to see what was on the other side.</para>
+...</chapter1>
+</book>
+```
+ 
 
 
 
+
+
+
+in order to realize the our topic however are 2 important use-cases for a particular type indexing.
 
 
 [Prev:]()  <<------->> [Next:]()
