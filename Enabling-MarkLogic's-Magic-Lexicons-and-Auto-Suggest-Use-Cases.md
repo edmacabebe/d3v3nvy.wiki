@@ -40,9 +40,13 @@ search:suggest("*orge",<options xmlns="http://marklogic.com/appservices/search">
  </default-suggestion-source>
 </options>)
 ```
-4. Expect an error, that says about "para" not being range indexed.
+4. Click Run. But expect an error, that says about "para" not being range indexed!
 5. In the Admin config at http://yourdomain:8001, go to the Databases/Samples/Element Range Indexes, add this index
 ![range-element-index](images/s02.png)
+6. Go back to the Query Console and click Run again. You'll see the ff result:
+```
+" George Washington crossed the Delaware to see what was on the other side. "
+```
 
 
 
