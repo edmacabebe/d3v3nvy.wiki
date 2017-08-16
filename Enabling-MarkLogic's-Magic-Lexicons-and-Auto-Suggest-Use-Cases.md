@@ -56,7 +56,7 @@ xquery version "1.0-ml";
 import module namespace search =
  "http://marklogic.com/appservices/search"
  at "/MarkLogic/appservices/search/search.xqy";
-let $options = <options xmlns="http://marklogic.com/appservices/search">
+let $options := <options xmlns="http://marklogic.com/appservices/search">
 <constraint name="suggestions">
     <range type="xs:string" collation="http://marklogic.com/collation/">
       <field name="any-field-name"/>
