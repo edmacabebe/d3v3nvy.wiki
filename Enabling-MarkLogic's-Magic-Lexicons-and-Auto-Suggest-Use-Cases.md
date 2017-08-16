@@ -14,7 +14,7 @@ Take the case of Auto-Suggest. It's most basic form almost naturally comes out o
 
 Let's begin with baby-steps as well. From what I gathered, to get started, let's initialize a DB, calling it Samples. 
 
-#1. Ingest a document, with a URI: /content/george.xml which is to contain
+1. Ingest a document, with a URI: /content/george.xml which is to contain
 ```
 <?xml  version="1.0" encoding="UTF-8"?>
 <book>
@@ -25,7 +25,24 @@ Let's begin with baby-steps as well. From what I gathered, to get started, let's
 ...</chapter1>
 </book>
 ```
- 
+2. Using the Query Console, we can warm it up by checking with fn:doc("/content/george.xml"). We should see the above content.
+3. Now, let's do this quick auto-suggest test,
+```
+xquery version "1.0-ml";
+import module namespace search =
+ "http://marklogic.com/appservices/search"
+ at "/MarkLogic/appservices/search/search.xqy";
+search:suggest("*orge",<options xmlns="http://marklogic.com/appservices/search">
+ <default-suggestion-source>
+   <range type="xs:string" facet="true">
+      <element ns="" name="para"/>
+   </range>
+ </default-suggestion-source>
+</options>)
+```
+4. Expect an error, that says about "para" not being range indexed.
+5. In the Admin config at http://yourdomain:8001, go to the Databases/Samples/Element Range Indexes, add this index
+![range-element-index](images/s02.png)
 
 
 
