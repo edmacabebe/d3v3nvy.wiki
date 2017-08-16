@@ -48,12 +48,26 @@ search:suggest("*orge",<options xmlns="http://marklogic.com/appservices/search">
 " George Washington crossed the Delaware to see what was on the other side. "
 ```
 
+Now that was easy right? But here's the rub and the more challenging part. We want to be able to specify that search:suggest will only lookup from elements [bookTitle and chapterTitle] and not from any other specific elements. How are we going to that? Deeper searches led me to "Field Range Index", which really resulted to something 'magical' as expected. 
+
+The trick was to setup a default-suggestion-source constraint in options. To do that, modify the Query Console code in #3 above, to look like so,
+```
+xquery version "1.0-ml";
+import module namespace search =
+ "http://marklogic.com/appservices/search"
+ at "/MarkLogic/appservices/search/search.xqy";
+search:suggest("*orge",<options xmlns="http://marklogic.com/appservices/search">
+<constraint name="suggestions">
+    <range type="xs:string" collation="http://marklogic.com/collation/">
+      <field name="any-field-name"/>
+    </range>
+  </constraint>
+  <default-suggestion-source ref="suggestions" /></options>)
+```
 
 
 
 
-
-in order to realize the our topic however are 2 important use-cases for a particular type indexing.
 
 
 [Prev:]()  <<------->> [Next:]()
