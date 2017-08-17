@@ -65,9 +65,17 @@ let $options := <options xmlns="http://marklogic.com/appservices/search">
   <default-suggestion-source ref="suggestions" /></options>
 search:suggest("*orge",$options)
 ```
+Then in your Admin config, setup the ff:
+1. Fields for "any-field-name"
+2. Field Range Index
+
+Still unconvinced? Let's progress applying what we've learned so far using the the built-in restful API for auto-suggest.
 
 
-
+Voila!
+ 
+----->I'm planning to break this into another article
+Now, for the second use-case, let's do the Lexicons. In my case, my objective is only to setup a vocabulary for words that belong to a set of stop words my client do not want included in their search term. This list contains more or less a hundred to couple hundred plus words.
 
 
 
