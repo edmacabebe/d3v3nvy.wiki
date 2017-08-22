@@ -1,8 +1,10 @@
 By [Edison Macabebe](edmacabebe@gmail.com) || [look me up in my linkedin](https://www.linkedin.com/in/edison-macabebe-31709b35/)
 
-For the second use-case, is how to leverage Lexicons. In my case, my objective is to setup a vocabulary for words that belong to a set of stop words that my client do not want included in their search term. This list contains not less than a hundred plus words.
+The second use-case that we wanted achieved is how to leverage Lexicons in order to setup a vocabulary of words that belong to a set of stop words that my client do not want included in their search term. This list contains not less than a hundred plus sorted words.
 
-Once again, the Field Range index came to my rescue.
+Prior to solving this problem, I'm faced with several choices in order to solve this. Having the list stored in an array variable in my server-side code is one way of attacking it, however, the potential dilemma with this approach is, programmatic pain. This if we foresee this early that nothing will change from the business end to modify the list. We can never tell. So, in order to avoid that, we should allow the client some flexibility to update the list, and voila, with just a fee seconds re-index, the list should already be available.
+
+Once more, the Field Range index came to my rescue. 
 
 
 
