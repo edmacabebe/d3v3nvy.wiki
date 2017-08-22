@@ -4,7 +4,7 @@ The second use-case that we wanted achieved is how to leverage Lexicons in order
 
 Prior to solving this problem, I'm faced with several choices in order to solve this. Having the list stored in an array variable in my server-side code is one way of attacking it, however, the potential dilemma with this approach is, programmatic pain. This if we foresee this early that nothing will change from the business end to modify the list. We can never tell. So, in order to avoid that, we should allow the client some flexibility to update the list, and voila, with just a fee seconds re-index, the list should already be available.
 
-Once more, the Field Range index came to my rescue. 
+I then rummage through the [MarkLogic indexing reference](https://docs.marklogic.com/guide/concepts/indexing), but once more, the Field Range index came to my rescue, because it fits as a solution when indexing Lexicons, since stopwords is a kind of lexicon. 
 
 
 
