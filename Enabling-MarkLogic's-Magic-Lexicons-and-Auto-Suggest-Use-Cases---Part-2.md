@@ -13,7 +13,22 @@ Before anything else, I have to decide where and how to contain the stop-words l
   "stopwords": ["SW0","SW1", ... , "SWn"] 
 }
 ```
-Then we load via mlcp or curl, whichever is most convenient to you. Let's try the form by invoking this,
+Make sure to create a .options first which may contain the ff:
+```
+import
+-input_file_path
+constants/*.json
+-output_collections
+constants
+-output_permissions
+${app-role},read,${app-role},update
+-output_uri_replace
+".*/constants/,'/constants/'"
+```
+Then we load via roxy/mlcp or curl, whichever is most convenient to you. Let's try the former by invoking this,
+```
+./ml local mlcp -options_file constants.options
+```
 
 
 
