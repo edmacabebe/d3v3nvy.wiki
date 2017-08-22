@@ -71,12 +71,11 @@ Then in your Admin config, setup the ff:
 
 Still unconvinced? Let's progress applying what we've learned so far using the the built-in restful API for auto-suggest.
 
+Here's the curl command line for invoking the rest-based API built-in auto-suggest.
 
-Voila!
- 
------>I'm planning to break this into another article
-Now, for the second use-case, let's do the Lexicons. In my case, my objective is only to setup a vocabulary for words that belong to a set of stop words my client do not want included in their search term. This list contains more or less a hundred to couple hundred plus words.
+curl --anyauth --user admin:admin -X GET -H "Accept: application/json" -i 'http://<your marklogic ip>:<your assigned port for your db>/v1/suggest?partial-q=*orge&options=opt-suggest'
 
+For that curl command to work though, the options XML above may be stored in a file called opt-suggest.xml and load it via mlcp or curl put. 
 
 
 [Prev:]()  <<------->> [Next:]()
